@@ -72,6 +72,27 @@ and see the API definition there.
 
 </details>
 
+### Used endpoints
+
+Station and connection searches use the DB Navigator app API
+(`app.services-bahn.de/mob/`). The responses are converted into the
+same objects which the bahn.de website API returns. If the DB Navigator
+API fails, the bahn.de website API (`int.bahn.de/web/api/`) is used as
+fallback. You can always use the website API with:
+
+```python
+from weiche import SynchronousApi
+
+api = SynchronousApi(use_navigator=False)
+```
+
+Both APIs block clients based on their TLS fingerprint. `weiche` uses
+the TLS configuration of
+[BetterBahn](https://github.com/BetterBahn/betterbahn): the key exchange
+groups `X25519MLKEM768:X25519:P-256:P-384` (Python 3.15+ with OpenSSL 3.5+)
+with certificate validation and HTTP/1.1. Older Python versions cannot
+configure multiple groups and only offer `X25519`.
+
 ### Use the asynchronous API
 
 ```python

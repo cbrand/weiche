@@ -1,0 +1,67 @@
+[
+ {
+  "locationId": "A=1@O=München Hbf@X=11558339@Y=48140229@U=80@L=8000261@p=1795628797@i=U×008020347@",
+  "locationType": "ST",
+  "name": "München Hbf",
+  "coordinates": {
+   "latitude": 48.140366,
+   "longitude": 11.558744
+  },
+  "evaNr": "8000261",
+  "products": [
+   "HOCHGESCHWINDIGKEITSZUEGE",
+   "INTERCITYUNDEUROCITYZUEGE",
+   "INTERREGIOUNDSCHNELLZUEGE",
+   "NAHVERKEHRSONSTIGEZUEGE",
+   "SBAHNEN",
+   "BUSSE",
+   "UBAHN",
+   "STRASSENBAHN"
+  ],
+  "stationId": "4234",
+  "weight": 32767
+ },
+ {
+  "locationId": "A=1@O=MÜNCHEN@X=11575383@Y=48134916@U=80@L=8096013@p=1795628797@i=U×008096013@",
+  "locationType": "ST",
+  "name": "MÜNCHEN",
+  "coordinates": {
+   "latitude": 48.134914,
+   "longitude": 11.575383
+  },
+  "evaNr": "8096013",
+  "products": [
+   "HOCHGESCHWINDIGKEITSZUEGE",
+   "INTERCITYUNDEUROCITYZUEGE",
+   "INTERREGIOUNDSCHNELLZUEGE",
+   "NAHVERKEHRSONSTIGEZUEGE",
+   "SBAHNEN",
+   "BUSSE",
+   "UBAHN",
+   "STRASSENBAHN"
+  ],
+  "weight": 32767
+ },
+ {
+  "locationId": "A=1@O=München Ost@X=11604975@Y=48127437@U=80@L=8000262@p=1795628797@i=U×008020234@",
+  "locationType": "ST",
+  "name": "München Ost",
+  "coordinates": {
+   "latitude": 48.1273,
+   "longitude": 11.604993
+  },
+  "evaNr": "8000262",
+  "products": [
+   "HOCHGESCHWINDIGKEITSZUEGE",
+   "INTERCITYUNDEUROCITYZUEGE",
+   "INTERREGIOUNDSCHNELLZUEGE",
+   "NAHVERKEHRSONSTIGEZUEGE",
+   "SBAHNEN",
+   "BUSSE",
+   "UBAHN",
+   "STRASSENBAHN"
+  ],
+  "stationId": "4241",
+  "weight": 32546
+ }
+]

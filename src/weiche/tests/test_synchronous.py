@@ -24,6 +24,20 @@ def test_connections_api() -> None:
     assert len(connections) == 10
 
 
+def test_connections_web_api() -> None:
+    api = SynchronousApi(use_navigator=False)
+    munich = api.search_locations("München Hbf", limit=1)[0]
+    berlin = api.search_locations("Berlin Hbf", limit=1)[0]
+
+    connections = api.search_connections(
+        at=datetime.now(),
+        from_location=munich.id,
+        to_location=berlin.id,
+        limit=10,
+    )
+    assert len(connections) == 10
+
+
 @pytest.mark.parametrize("target", ["Amsterdam", "Wien Hbf", "Paris", "London"])
 def test_connections_api_international(target: str) -> None:
     api = SynchronousApi()

@@ -3,3 +3,4 @@ include README.rst
 include LICENSE
 recursive-include docs *.rst conf.py Makefile
 recursive-include src *.py
+recursive-include src/weiche/tests/fixtures *.json

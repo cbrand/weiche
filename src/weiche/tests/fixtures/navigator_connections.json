@@ -1,0 +1,1320 @@
+{
+ "verbindungen": [
+  {
+   "verbindung": {
+    "reiseDauer": 6720,
+    "alternative": false,
+    "checksum": "b9712fd3_3",
+    "umstiegeAnzahl": 0,
+    "schemaVersion": "1.25.15",
+    "schemaName": "trip",
+    "kontext": "¶HKI¶T$A=1@O=Hamburg Hbf@X=10006909@Y=53552733@L=8002549@a=128@$A=1@O=Berlin Hbf@X=13369549@Y=52525589@L=8098160@a=128@$202611290501$202611290653$RJ            171$$1$$$$$$¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#81#AM2#0#RT#7#¶KCC¶I1ZFIzEjRVJHIzEjSElOIzAjRUNLIzUwNzE4MXw1MDcxODF8NTA3MjkzfDUwNzI5M3wwfDB8NXw1MDY4MTV8MXwwfDEwNTB8MHwwfC0yMTQ3NDgzNjQ4I0dBTSMyOTExMjYwNTAxIwpaI1ZOIzEjU1QjMTc5NTYyODc5NyNQSSMwI1pJIzMxNjk2NCNUQSMwI0RBIzI5MTEyNiMxUyM4MDAyNTUzIzFUIzQzOCNMUyM1NDAwMDE0I0xUIzExMjUjUFUjODAjUlQjMSNDQSNSSiNaRSMxNzEjWkIjUkogICAgICAgICAgICAxNzEjUEMjMCNGUiM4MDAyNTQ5I0ZUIzUwMSNUTyM4MDk4MTYwI1RUIzY1MyM=¶KRCC¶#VE#1#¶SC¶1_H4sIAAAAAAACA3WP70rDMBTFX0Xu5zqS1LRNoVC7MqYMN2QTRfyQrdms9M9M02EpfQ4fyBfztnMoqARCzsnJ+d20cFAafKAj4YEF6s2giKPRXTyiDA2tXsFvoajzCfjc6g8R+MSCsjaxNArTjDCHUtY/R3OZ5oPJuEcIWtuh4Zxa8FI0k8zoGfiPLZhm38cWt/MYQ3mZ9OrqZoziILO6V5QwG7qnYajx8+5YjORE7Wfl5liTpQkmLwMazoOpzNe13p1N19vwPqCEEEcQET4E3OacubYdrgKPhDPcCOMXItwH1BXcYZ4r3DANVh/vhOAdJS4NcY7KHP83GYaQWv9JjZTO0uIEtW1H9NUIZbi4J76hlFKH/AN1uHDEb+hOmfh2Cb7RtRrUoswaxKkf1nVZ60I1UVkXSQX+VmbVV1ZWVZZW5pRVm3Ihtcwx1HZd9wnmmgWw+gEAAA==",
+    "echtzeitNotizen": [],
+    "himNotizen": [],
+    "auslastungsInfos": [
+     {
+      "klasse": "KLASSE_1",
+      "stufe": 1,
+      "anzeigeTextKurz": "Geringe Auslastung erwartet"
+     },
+     {
+      "klasse": "KLASSE_2",
+      "stufe": 1,
+      "anzeigeTextKurz": "Geringe Auslastung erwartet"
+     }
+    ],
+    "serviceDays": [
+     {
+      "irregular": "29. Nov bis 5. Dez 2026",
+      "letztesDatumInZeitraum": "2026-12-05",
+      "planungsZeitraumAnfang": "2025-12-14",
+      "planungsZeitraumEnde": "2027-12-11",
+      "regular": "nicht täglich",
+      "wochentage": [
+       "MO",
+       "DI",
+       "MI",
+       "DO",
+       "FR",
+       "SA",
+       "SO"
+      ]
+     }
+    ],
+    "verbindungsAbschnitte": [
+     {
+      "administrationId": "80____",
+      "risZuglaufId": "RJ_171",
+      "risAbfahrtId": "8002549_2026-11-29T05:01:00+01:00",
+      "kurztext": "RJ",
+      "mitteltext": "RJ 171",
+      "langtext": "RJ 171",
+      "zuglaufId": "2|#VN#1#ST#1795628797#PI#0#ZI#316964#TA#0#DA#291126#1S#8002553#1T#438#LS#5400014#LT#1125#PU#80#RT#1#CA#RJ#ZE#171#ZB#RJ            171#PC#0#FR#8002553#FT#438#TO#5400014#TT#1125#",
+      "reservierungsMeldungen": [],
+      "nummer": 0,
+      "abschnittsDauer": 6720,
+      "typ": "FAHRZEUG",
+      "halte": [
+       {
+        "abgangsDatum": "2026-11-29T05:01:00+01:00",
+        "ort": {
+         "name": "Hamburg Hbf",
+         "locationId": "A=1@O=Hamburg Hbf@X=10006909@Y=53552733@U=80@L=8002549@i=U×008001071@",
+         "evaNr": "8002549",
+         "position": {
+          "latitude": 53.55353,
+          "longitude": 10.00636
+         },
+         "stationId": "2514"
+        },
+        "gleis": "8",
+        "plattform": "8",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 1,
+          "anzeigeTextKurz": "Geringe Auslastung erwartet"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 1,
+          "anzeigeTextKurz": "Geringe Auslastung erwartet"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-29T06:38:00+01:00",
+        "abgangsDatum": "2026-11-29T06:43:00+01:00",
+        "ort": {
+         "name": "Berlin-Spandau",
+         "locationId": "A=1@O=Berlin-Spandau@X=13196902@Y=52534650@U=80@L=8010404@i=U×008003025@",
+         "evaNr": "8010404",
+         "position": {
+          "latitude": 52.533787,
+          "longitude": 13.200947
+         },
+         "stationId": "0561"
+        },
+        "gleis": "5",
+        "plattform": "5",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-29T06:53:00+01:00",
+        "ort": {
+         "name": "Berlin Hbf",
+         "locationId": "A=1@O=Berlin Hbf@X=13369549@Y=52525589@U=80@L=8098160@i=U×008031922@",
+         "evaNr": "8098160",
+         "mainMastEvaNr": "8011160",
+         "position": {
+          "latitude": 52.52585,
+          "longitude": 13.368892
+         },
+         "stationId": "1071"
+        },
+        "gleis": "2",
+        "plattform": "2",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       }
+      ],
+      "himNotizen": [
+       {
+        "text": "Aufzug Hamburg Hbf Gl. 1/2 außer Betrieb bis 18.12.26 !",
+        "prio": "NORMAL",
+        "ueberschrift": "Information.",
+        "letzteAktualisierung": "2026-11-28T07:44:13+00:00"
+       }
+      ],
+      "echtzeitNotizen": [],
+      "attributNotizen": [
+       {
+        "text": "Fahrradmitnahme reservierungspflichtig",
+        "key": "FR",
+        "priority": 260
+       },
+       {
+        "text": "Fahrradmitnahme begrenzt möglich",
+        "key": "FB",
+        "priority": 260
+       },
+       {
+        "text": "Bordrestaurant",
+        "key": "BR",
+        "priority": 450
+       },
+       {
+        "text": "Rollstuhl: Einstieg mit Bahnhofs-/Zugpersonal, Anmeldung empfohlen",
+        "key": "EH",
+        "priority": 560
+       },
+       {
+        "text": "DB Fernverkehr AG",
+        "key": "OP"
+       }
+      ],
+      "abgangsOrt": {
+       "name": "Hamburg Hbf",
+       "locationId": "A=1@O=Hamburg Hbf@X=10006909@Y=53552733@U=80@L=8002549@i=U×008001071@",
+       "evaNr": "8002549",
+       "position": {
+        "latitude": 53.55353,
+        "longitude": 10.00636
+       },
+       "stationId": "2514"
+      },
+      "abgangsDatum": "2026-11-29T05:01:00+01:00",
+      "ankunftsOrt": {
+       "name": "Berlin Hbf",
+       "locationId": "A=1@O=Berlin Hbf@X=13369549@Y=52525589@U=80@L=8098160@i=U×008031922@",
+       "evaNr": "8098160",
+       "mainMastEvaNr": "8011160",
+       "position": {
+        "latitude": 52.52585,
+        "longitude": 13.368892
+       },
+       "stationId": "1071"
+      },
+      "ankunftsDatum": "2026-11-29T06:53:00+01:00",
+      "verkehrsmittelNummer": "171",
+      "zugNummer": "171",
+      "richtung": "Praha hl.n.",
+      "produktGattung": "ICE",
+      "produktGattungen": "ICE",
+      "wagenreihung": true,
+      "auslastungsInfos": [
+       {
+        "klasse": "KLASSE_1",
+        "stufe": 1,
+        "anzeigeTextKurz": "Geringe Auslastung erwartet"
+       },
+       {
+        "klasse": "KLASSE_2",
+        "stufe": 1,
+        "anzeigeTextKurz": "Geringe Auslastung erwartet"
+       }
+      ],
+      "parallelZuege": [],
+      "weiterfahrtAmGleichenBahnsteig": false,
+      "weitereAbfahrten": false
+     }
+    ],
+    "zusaetzlicherZubringer": false
+   },
+   "angebote": {
+    "angebotsMeldungen": [],
+    "angebotsHinweise": [],
+    "angebotsHinweisDetails": [],
+    "angebotsInformationen": [],
+    "reservierungsMeldungen": [],
+    "alterseingabeErforderlich": false,
+    "angebotseinholungNachgelagert": false,
+    "angebotsCluster": [],
+    "preise": {
+     "istTeilpreis": false,
+     "hinRueckPauschalpreis": false,
+     "gesamt": {
+      "klasse": "KLASSE_2",
+      "ab": {
+       "waehrung": "EUR",
+       "betrag": 79.99
+      }
+     }
+    },
+    "fahrradmitnahmeMoeglich": "KEINE_ANZEIGE",
+    "rollstuhlmitnahmeMoeglich": "KEINE_ANZEIGE"
+   }
+  },
+  {
+   "verbindung": {
+    "reiseDauer": 3840,
+    "alternative": false,
+    "checksum": "c884780c_3",
+    "umstiegeAnzahl": 0,
+    "schemaVersion": "1.25.15",
+    "schemaName": "trip",
+    "kontext": "¶HKI¶T$A=1@O=Stuttgart Hbf@X=9182760@Y=48784782@L=8000096@a=128@$A=1@O=Ulm Hbf@X=9982611@Y=48399397@L=8000170@a=128@$202611282339$202611290043$             4239$$3$$$$$$¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#81#AM2#0#RT#7#¶KCC¶I1ZFIzEjRVJHIzEjSElOIzAjRUNLIzUwNjg1OXw1MDY4NTl8NTA2OTIzfDUwNjkyM3wwfDB8MzI1fDUwNjgxM3w0fDB8MTA1MHwwfDB8LTIxNDc0ODM2NDgjR0FNIzI4MTEyNjIzMzkjClojVk4jMSNTVCMxNzk1NjI4Nzk3I1BJIzAjWkkjMTk5MjMwI1RBIzAjREEjMjgxMTI2IzFTIzgwMDAwOTYjMVQjMjMzOSNMUyM4MDAwMTcwI0xUIzEwMDQzI1BVIzgwI1JUIzEjQ0EjTlJFI1pFIzQyMzkjWkIjICAgICAgICAgICAgIDQyMzkjUEMjMyNGUiM4MDAwMDk2I0ZUIzIzMzkjVE8jODAwMDE3MCNUVCMxMDA0MyM=¶KRCC¶#VE#1#¶SC¶1_H4sIAAAAAAACA3WQ0UrDMBiFX0X+6zqSdGuTQCFuZagMN+YmingR12xW0nam6bCUPocP5IuZdgoDNRch53Byvj9p4KAMcMADRsED9W6diMeDu3iAiTOMegPeQF5lU+AjrzuMgSMPisrG0iqXJogEGJPuujNXadabBLnlrG3fcI49eM3rqbZmBvyxAVvvu9hiOY9dKCuSTl3dTJw4SF11CiPiQ/vUDzV52R2LHTlR+1mxOdboNHHJiwiLeXRrK2t30tizy+etuI8YpiQMkHiIhjSkw5ASsY4oEjO3ucUCsY9wyEYBoSELRRqtPz8Qoogw5A+FG6S0xwdO+ymkMX9i1zr7ATLa/UQP9BnzXekJEIfoXyBG/m/gTtl4uQJuTaV6tSh0rdNcnVjXRWVyVY+LKk9K4Fupy++sLEudlvYnqzbFQhqZuVDTtu0XO+xL4PcBAAA=",
+    "topNotiz": {
+     "prio": "HOCH",
+     "text": "Verbindung fällt aus"
+    },
+    "echtzeitNotizen": [
+     {
+      "text": "Verbindung fällt aus",
+      "prio": "HOCH"
+     }
+    ],
+    "himNotizen": [],
+    "auslastungsInfos": [
+     {
+      "klasse": "KLASSE_1",
+      "stufe": 0,
+      "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+     },
+     {
+      "klasse": "KLASSE_2",
+      "stufe": 0,
+      "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+     }
+    ],
+    "serviceDays": [
+     {
+      "irregular": "28. Nov bis 12. Dez 2026; nicht 3., 7. Dez 2026",
+      "letztesDatumInZeitraum": "2026-12-12",
+      "planungsZeitraumAnfang": "2025-12-14",
+      "planungsZeitraumEnde": "2027-12-11",
+      "regular": "nicht täglich",
+      "wochentage": [
+       "MO",
+       "DI",
+       "MI",
+       "FR",
+       "SA",
+       "SO"
+      ]
+     }
+    ],
+    "verbindungsAbschnitte": [
+     {
+      "administrationId": "800694",
+      "risZuglaufId": "RE_4239",
+      "risAbfahrtId": "8000096_2026-11-28T23:39:00+01:00",
+      "kurztext": "RE",
+      "mitteltext": "RE5",
+      "langtext": "RE5 (4239)",
+      "zuglaufId": "2|#VN#1#ST#1795628797#PI#0#ZI#199230#TA#0#DA#281126#1S#8000096#1T#2339#LS#8000170#LT#10043#PU#80#RT#1#CA#NRE#ZE#4239#ZB#             4239#PC#3#FR#8000096#FT#2339#TO#8000170#TT#10043#",
+      "reservierungsMeldungen": [],
+      "nummer": 0,
+      "abschnittsDauer": 3840,
+      "typ": "FAHRZEUG",
+      "halte": [
+       {
+        "abgangsDatum": "2026-11-28T23:39:00+01:00",
+        "ort": {
+         "name": "Stuttgart Hbf",
+         "locationId": "A=1@O=Stuttgart Hbf@X=9182760@Y=48784782@U=80@L=8000096@i=U×008029034@",
+         "evaNr": "8000096",
+         "position": {
+          "latitude": 48.784782,
+          "longitude": 9.18276
+         },
+         "stationId": "6071"
+        },
+        "gleis": "16",
+        "plattform": "16",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [
+         {
+          "text": "Halt entfällt",
+          "prio": "HOCH"
+         }
+        ],
+        "himNotizen": [],
+        "ersatzhaltNotiz": {
+         "typ": "GECANCELT",
+         "text": "Halt entfällt"
+        },
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T23:48:00+01:00",
+        "abgangsDatum": "2026-11-28T23:49:00+01:00",
+        "ort": {
+         "name": "Esslingen(Neckar)",
+         "locationId": "A=1@O=Esslingen(Neckar)@X=9300518@Y=48738542@U=80@L=8001920@i=U×008029055@",
+         "evaNr": "8001920",
+         "position": {
+          "latitude": 48.738693,
+          "longitude": 9.299952
+         },
+         "stationId": "1716"
+        },
+        "gleis": "5",
+        "plattform": "5",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [
+         {
+          "text": "Halt entfällt",
+          "prio": "HOCH"
+         }
+        ],
+        "himNotizen": [],
+        "ersatzhaltNotiz": {
+         "typ": "GECANCELT",
+         "text": "Halt entfällt"
+        },
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T23:55:00+01:00",
+        "abgangsDatum": "2026-11-28T23:56:00+01:00",
+        "ort": {
+         "name": "Plochingen",
+         "locationId": "A=1@O=Plochingen@X=9410807@Y=48713084@U=80@L=8000302@i=U×008029060@",
+         "evaNr": "8000302",
+         "position": {
+          "latitude": 48.712868,
+          "longitude": 9.411113
+         },
+         "stationId": "4967"
+        },
+        "gleis": "4",
+        "plattform": "4",
+        "ezGleis": "7",
+        "ezPlattform": "7",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [
+         {
+          "text": "Halt entfällt",
+          "prio": "HOCH"
+         }
+        ],
+        "himNotizen": [],
+        "ersatzhaltNotiz": {
+         "typ": "GECANCELT",
+         "text": "Halt entfällt"
+        },
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-29T00:06:00+01:00",
+        "abgangsDatum": "2026-11-29T00:07:00+01:00",
+        "ort": {
+         "name": "Göppingen",
+         "locationId": "A=1@O=Göppingen@X=9651970@Y=48700023@U=80@L=8000127@i=U×008029066@",
+         "evaNr": "8000127",
+         "position": {
+          "latitude": 48.69996,
+          "longitude": 9.651943
+         },
+         "stationId": "2189"
+        },
+        "gleis": "6",
+        "plattform": "6",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [
+         {
+          "text": "Halt entfällt",
+          "prio": "HOCH"
+         }
+        ],
+        "himNotizen": [],
+        "ersatzhaltNotiz": {
+         "typ": "GECANCELT",
+         "text": "Halt entfällt"
+        },
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-29T00:18:00+01:00",
+        "abgangsDatum": "2026-11-29T00:19:00+01:00",
+        "ort": {
+         "name": "Geislingen(Steige)",
+         "locationId": "A=1@O=Geislingen(Steige)@X=9841939@Y=48619354@U=80@L=8002218@i=U×008029086@",
+         "evaNr": "8002218",
+         "position": {
+          "latitude": 48.61958,
+          "longitude": 9.841759
+         },
+         "stationId": "2045"
+        },
+        "gleis": "2",
+        "plattform": "2",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [
+         {
+          "text": "Halt entfällt",
+          "prio": "HOCH"
+         }
+        ],
+        "himNotizen": [],
+        "ersatzhaltNotiz": {
+         "typ": "GECANCELT",
+         "text": "Halt entfällt"
+        },
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-29T00:43:00+01:00",
+        "ort": {
+         "name": "Ulm Hbf",
+         "locationId": "A=1@O=Ulm Hbf@X=9982611@Y=48399397@U=80@L=8000170@i=U×008029103@",
+         "evaNr": "8000170",
+         "position": {
+          "latitude": 48.399586,
+          "longitude": 9.982422
+         },
+         "stationId": "6323"
+        },
+        "gleis": "4 Nord",
+        "plattform": "4 Nord",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [
+         {
+          "text": "Halt entfällt",
+          "prio": "HOCH"
+         }
+        ],
+        "himNotizen": [],
+        "ersatzhaltNotiz": {
+         "typ": "GECANCELT",
+         "text": "Halt entfällt"
+        },
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       }
+      ],
+      "himNotizen": [],
+      "echtzeitNotizen": [
+       {
+        "text": "Für 4239 verkehrt Ersatzfahrt RE 32570 zwischen Stuttgart Hbf und Ulm Hbf",
+        "prio": "HOCH"
+       }
+      ],
+      "attributNotizen": [
+       {
+        "text": "Fahrradmitnahme begrenzt möglich",
+        "key": "FB",
+        "priority": 260
+       },
+       {
+        "text": "Rollstuhl: Einstieg mit Bahnhofs-/Zugpersonal, Anmeldung empfohlen",
+        "key": "EH",
+        "priority": 560
+       },
+       {
+        "text": "WLAN verfügbar",
+        "key": "WV",
+        "priority": 710
+       },
+       {
+        "text": "DB Regio AG Baden-Württemberg",
+        "key": "OP"
+       }
+      ],
+      "abgangsOrt": {
+       "name": "Stuttgart Hbf",
+       "locationId": "A=1@O=Stuttgart Hbf@X=9182760@Y=48784782@U=80@L=8000096@i=U×008029034@",
+       "evaNr": "8000096",
+       "position": {
+        "latitude": 48.784782,
+        "longitude": 9.18276
+       },
+       "stationId": "6071"
+      },
+      "abgangsDatum": "2026-11-28T23:39:00+01:00",
+      "ankunftsOrt": {
+       "name": "Ulm Hbf",
+       "locationId": "A=1@O=Ulm Hbf@X=9982611@Y=48399397@U=80@L=8000170@i=U×008029103@",
+       "evaNr": "8000170",
+       "position": {
+        "latitude": 48.399586,
+        "longitude": 9.982422
+       },
+       "stationId": "6323"
+      },
+      "ankunftsDatum": "2026-11-29T00:43:00+01:00",
+      "verkehrsmittelNummer": "4239",
+      "zugNummer": "4239",
+      "richtung": "Ulm Hbf",
+      "produktGattung": "RB",
+      "produktGattungen": "RB",
+      "wagenreihung": true,
+      "auslastungsInfos": [
+       {
+        "klasse": "KLASSE_1",
+        "stufe": 0,
+        "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+       },
+       {
+        "klasse": "KLASSE_2",
+        "stufe": 0,
+        "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+       }
+      ],
+      "parallelZuege": [],
+      "weiterfahrtAmGleichenBahnsteig": false,
+      "weitereAbfahrten": false
+     }
+    ],
+    "zusaetzlicherZubringer": false
+   },
+   "angebote": {
+    "angebotsMeldungen": [
+     "Buchung nicht möglich",
+     "Verbindung liegt in der Vergangenheit"
+    ],
+    "angebotsHinweise": [],
+    "angebotsHinweisDetails": [],
+    "angebotsInformationen": [],
+    "reservierungsMeldungen": [],
+    "alterseingabeErforderlich": false,
+    "angebotseinholungNachgelagert": false,
+    "angebotsCluster": [],
+    "fahrradmitnahmeMoeglich": "KEINE_ANZEIGE",
+    "rollstuhlmitnahmeMoeglich": "KEINE_ANZEIGE"
+   }
+  },
+  {
+   "verbindung": {
+    "reiseDauer": 5100,
+    "alternative": false,
+    "checksum": "c614d9b8_3",
+    "umstiegeAnzahl": 1,
+    "schemaVersion": "1.25.15",
+    "schemaName": "trip",
+    "kontext": "¶HKI¶T$A=1@O=Frankfurt(Main)Hbf@X=8662833@Y=50106682@L=8000105@a=128@$A=1@O=Ladenburg@X=8602803@Y=49474246@L=8003489@a=128@$202611282234$202611282326$             4685$$1$$$$$$§W$A=1@O=Ladenburg@X=8602803@Y=49474246@L=8003489@a=128@$A=1@O=Bahnhof, Ladenburg@X=8602812@Y=49473743@L=365348@a=128@$202611282326$202611282331$$$1$$$$$$§T$A=1@O=Bahnhof, Ladenburg@X=8602812@Y=49473743@L=365348@a=128@$A=1@O=Hauptbahnhof, Mannheim@X=8470526@Y=49479648@L=376001@a=128@$202611282337$202611290001$Bus         RE60E$$1$$$$$$¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#81#AM2#0#RT#7#¶KCC¶I1ZFIzEjRVJHIzMjSElOIzAjRUNLIzUwNjc5NHw1MDY3OTR8NTA2ODgxfDUwNjg4MXwwfDB8MzI1fDUwNjc5MHwxfDB8MjZ8MHwwfC0yMTQ3NDgzNjQ4I0dBTSMyODExMjYyMjM0IwpaI1ZOIzEjU1QjMTc5NTYyODc5NyNQSSMwI1pJIzE5NDkzMyNUQSMwI0RBIzI4MTEyNiMxUyM4MDAwMTA1IzFUIzIyMzQjTFMjODAwMDYzMSNMVCMyMzMxI1BVIzgwI1JUIzEjQ0EjTlJFI1pFIzQ2ODUjWkIjICAgICAgICAgICAgIDQ2ODUjUEMjMyNGUiM4MDAwMTA1I0ZUIzIyMzQjVE8jODAwMzQ4OSNUVCMyMzI2IwpGI1ZOIzAjU1QjMTc5NTYyODc5NyNQSSMwI1BVIzgwI1pJIzIyODQzOTc5MjcjREEjMjgxMTI2I0ZSIzgwMDM0ODkjVE8jMzY1MzQ4I0ZUIzIzMjYjVFQjMjMzMSNUUyMwI0ZGIyNGViMwIwpaI1ZOIzEjU1QjMTc5NTYyODc5NyNQSSMwI1pJIzEzMDAyNCNUQSMxI0RBIzI4MTEyNiMxUyMzNjUzNDgjMVQjMjMzNyNMUyMzNzYwMDEjTFQjMTAwMDEjUFUjODAjUlQjMSNDQSNCc3YjWkUjUkU2MEUjWkIjQnVzICAgICAgICAgUkU2MEUjUEMjMyNGUiMzNjUzNDgjRlQjMjMzNyNUTyMzNzYwMDEjVFQjMTAwMDEj¶KRCC¶#VE#1#¶SC¶1_H4sIAAAAAAACA3WP7UrDMBSGb0XyS6GOJP1KC4W6laKyuTE2UcQfcU23apvONB2W0evwgrwxT7sJivon5H15cp6TPdoJhXxEBh5DBhJvGkI0HNxGA0KhUOIV+Xsk6yJGvm10lyHysYHKWkdcC6Appg4htHsO5SIr+pKaJsZQpf2Ec2KgZ9nEuVZj5D/skW62HTabTyOAijLp0tXNCMKO53WXCKYmah/7pUab9WEwmBOxHZerw5g8S4C8CEg4DWLF5UtaK3064Zk8u3xKw7uAOQ5lphneBzYm2HEYDZcBw+EYDgyNHW4D4no2UK7nhlmw/HjHmGECMAthm0offhn3q3Cl/nRPuJQbkRUnR6vlMI+4YLU8y/VM+4eVWtZ/VgvO39a10NF8gXytatGnWZk3eSbFt+q6rJUUzbCsZVIhP+V5dWR5VeVZpb9YsSpnXPECoH3btp8zfeKyAQIAAA==",
+    "echtzeitNotizen": [],
+    "himNotizen": [],
+    "auslastungsInfos": [
+     {
+      "klasse": "KLASSE_2",
+      "stufe": 2,
+      "anzeigeTextKurz": "Mittlere Auslastung erwartet",
+      "anzeigeTextLang": "Wir erwarten im Verlauf Ihrer Reise eine mittlere Auslastung."
+     }
+    ],
+    "serviceDays": [
+     {
+      "irregular": "28. Nov 2026, 6. Dez 2026",
+      "letztesDatumInZeitraum": "2026-12-06",
+      "planungsZeitraumAnfang": "2025-12-14",
+      "planungsZeitraumEnde": "2027-12-11",
+      "regular": "nicht täglich",
+      "wochentage": [
+       "SA"
+      ]
+     }
+    ],
+    "verbindungsAbschnitte": [
+     {
+      "administrationId": "800574",
+      "risZuglaufId": "RE_4685",
+      "risAbfahrtId": "8000105_2026-11-28T22:34:00+01:00",
+      "kurztext": "RE",
+      "mitteltext": "RE60",
+      "langtext": "RE60 (4685)",
+      "zuglaufId": "2|#VN#1#ST#1795628797#PI#0#ZI#194933#TA#0#DA#281126#1S#8000105#1T#2234#LS#8000631#LT#2331#PU#80#RT#1#CA#NRE#ZE#4685#ZB#             4685#PC#3#FR#8000105#FT#2234#TO#8000631#TT#2331#",
+      "reservierungsMeldungen": [],
+      "nummer": 0,
+      "abschnittsDauer": 3120,
+      "typ": "FAHRZEUG",
+      "halte": [
+       {
+        "abgangsDatum": "2026-11-28T22:34:00+01:00",
+        "ezAbgangsDatum": "2026-11-28T22:36:00+01:00",
+        "ort": {
+         "name": "Frankfurt(Main)Hbf",
+         "locationId": "A=1@O=Frankfurt(Main)Hbf@X=8662833@Y=50106682@U=80@L=8000105@i=U×008011068@",
+         "evaNr": "8000105",
+         "position": {
+          "latitude": 50.106815,
+          "longitude": 8.663003
+         },
+         "stationId": "1866"
+        },
+        "gleis": "12",
+        "plattform": "12",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 2,
+          "anzeigeTextKurz": "Mittlere Auslastung erwartet",
+          "anzeigeTextLang": "Wir erwarten im Verlauf Ihrer Reise eine mittlere Auslastung."
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T22:43:00+01:00",
+        "abgangsDatum": "2026-11-28T22:44:00+01:00",
+        "ezAbgangsDatum": "2026-11-28T22:46:00+01:00",
+        "ezAnkunftsDatum": "2026-11-28T22:46:00+01:00",
+        "ort": {
+         "name": "Langen(Hess)",
+         "locationId": "A=1@O=Langen(Hess)@X=8656783@Y=49993616@U=80@L=8003523@i=U×008011285@",
+         "evaNr": "8003523",
+         "position": {
+          "latitude": 49.993534,
+          "longitude": 8.656828
+         },
+         "stationId": "3524"
+        },
+        "gleis": "2",
+        "plattform": "2",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 2,
+          "anzeigeTextKurz": "Mittlere Auslastung erwartet",
+          "anzeigeTextLang": "Wir erwarten im Verlauf Ihrer Reise eine mittlere Auslastung."
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T22:51:00+01:00",
+        "abgangsDatum": "2026-11-28T22:53:00+01:00",
+        "ezAbgangsDatum": "2026-11-28T22:55:00+01:00",
+        "ezAnkunftsDatum": "2026-11-28T22:54:00+01:00",
+        "ort": {
+         "name": "Darmstadt Hbf",
+         "locationId": "A=1@O=Darmstadt Hbf@X=8629635@Y=49872504@U=80@L=8000068@i=U×008011336@",
+         "evaNr": "8000068",
+         "position": {
+          "latitude": 49.872547,
+          "longitude": 8.629707
+         },
+         "stationId": "1126"
+        },
+        "gleis": "10",
+        "plattform": "10",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 1,
+          "anzeigeTextKurz": "Geringe Auslastung erwartet"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T23:00:00+01:00",
+        "abgangsDatum": "2026-11-28T23:00:00+01:00",
+        "ezAbgangsDatum": "2026-11-28T23:02:00+01:00",
+        "ezAnkunftsDatum": "2026-11-28T23:02:00+01:00",
+        "ort": {
+         "name": "Bickenbach(Bergstr)",
+         "locationId": "A=1@O=Bickenbach(Bergstr)@X=8603495@Y=49760382@U=80@L=8000948@i=U×008011298@",
+         "evaNr": "8000948",
+         "position": {
+          "latitude": 49.759624,
+          "longitude": 8.603432
+         },
+         "stationId": "0618"
+        },
+        "gleis": "3",
+        "plattform": "3",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 1,
+          "anzeigeTextKurz": "Geringe Auslastung erwartet"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T23:03:00+01:00",
+        "abgangsDatum": "2026-11-28T23:04:00+01:00",
+        "ezAbgangsDatum": "2026-11-28T23:06:00+01:00",
+        "ezAnkunftsDatum": "2026-11-28T23:05:00+01:00",
+        "ort": {
+         "name": "Zwingenberg(Bergstr)",
+         "locationId": "A=1@O=Zwingenberg(Bergstr)@X=8609122@Y=49725899@U=80@L=8006687@i=U×008011303@",
+         "evaNr": "8006687",
+         "position": {
+          "latitude": 49.72562,
+          "longitude": 8.608987
+         },
+         "stationId": "7075"
+        },
+        "gleis": "2",
+        "plattform": "2",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 1,
+          "anzeigeTextKurz": "Geringe Auslastung erwartet"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T23:07:00+01:00",
+        "abgangsDatum": "2026-11-28T23:08:00+01:00",
+        "ezAbgangsDatum": "2026-11-28T23:10:00+01:00",
+        "ezAnkunftsDatum": "2026-11-28T23:10:00+01:00",
+        "ort": {
+         "name": "Bensheim",
+         "locationId": "A=1@O=Bensheim@X=8616718@Y=49681330@U=80@L=8000031@i=U×008011306@",
+         "evaNr": "8000031",
+         "position": {
+          "latitude": 49.68142,
+          "longitude": 8.616646
+         },
+         "stationId": "0488"
+        },
+        "gleis": "2",
+        "plattform": "2",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 1,
+          "anzeigeTextKurz": "Geringe Auslastung erwartet"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T23:12:00+01:00",
+        "abgangsDatum": "2026-11-28T23:12:00+01:00",
+        "ezAbgangsDatum": "2026-11-28T23:14:00+01:00",
+        "ezAnkunftsDatum": "2026-11-28T23:13:00+01:00",
+        "ort": {
+         "name": "Heppenheim(Bergstr)",
+         "locationId": "A=1@O=Heppenheim(Bergstr)@X=8633375@Y=49641553@U=80@L=8002757@i=U×008011307@",
+         "evaNr": "8002757",
+         "position": {
+          "latitude": 49.641563,
+          "longitude": 8.633366
+         },
+         "stationId": "2693"
+        },
+        "gleis": "2",
+        "plattform": "2",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 1,
+          "anzeigeTextKurz": "Geringe Auslastung erwartet"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T23:16:00+01:00",
+        "abgangsDatum": "2026-11-28T23:16:00+01:00",
+        "ezAbgangsDatum": "2026-11-28T23:18:00+01:00",
+        "ezAnkunftsDatum": "2026-11-28T23:18:00+01:00",
+        "ort": {
+         "name": "Hemsbach",
+         "locationId": "A=1@O=Hemsbach@X=8648720@Y=49590872@U=80@L=8002748@i=U×008011309@",
+         "evaNr": "8002748",
+         "position": {
+          "latitude": 49.590538,
+          "longitude": 8.648702
+         },
+         "stationId": "2684"
+        },
+        "gleis": "3",
+        "plattform": "3",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 1,
+          "anzeigeTextKurz": "Geringe Auslastung erwartet"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T23:20:00+01:00",
+        "abgangsDatum": "2026-11-28T23:20:00+01:00",
+        "ezAbgangsDatum": "2026-11-28T23:22:00+01:00",
+        "ezAnkunftsDatum": "2026-11-28T23:21:00+01:00",
+        "ort": {
+         "name": "Weinheim(Bergstr)Hbf",
+         "locationId": "A=1@O=Weinheim(Bergstr)Hbf@X=8665350@Y=49553306@U=80@L=8000377@i=U×008011311@",
+         "evaNr": "8000377",
+         "position": {
+          "latitude": 49.553738,
+          "longitude": 8.66561
+         },
+         "stationId": "6622"
+        },
+        "gleis": "3",
+        "plattform": "3",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 1,
+          "anzeigeTextKurz": "Geringe Auslastung erwartet"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-28T23:26:00+01:00",
+        "ezAnkunftsDatum": "2026-11-28T23:28:00+01:00",
+        "ort": {
+         "name": "Ladenburg",
+         "locationId": "A=1@O=Ladenburg@X=8602803@Y=49474246@U=80@L=8003489@i=U×008011332@",
+         "evaNr": "8003489",
+         "position": {
+          "latitude": 49.47349,
+          "longitude": 8.602128
+         },
+         "stationId": "3490"
+        },
+        "gleis": "2",
+        "plattform": "2",
+        "plattformTyp": "PL",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       }
+      ],
+      "himNotizen": [],
+      "echtzeitNotizen": [],
+      "attributNotizen": [
+       {
+        "text": "Fahrradmitnahme begrenzt möglich",
+        "key": "FB",
+        "priority": 260
+       },
+       {
+        "text": "Rollstuhl: Einstieg mit Bahnhofs-/Zugpersonal, Anmeldung empfohlen",
+        "key": "EH",
+        "priority": 560
+       },
+       {
+        "text": "Klimaanlage",
+        "key": "KL",
+        "priority": 610
+       },
+       {
+        "text": "WLAN verfügbar",
+        "key": "WV",
+        "priority": 710
+       },
+       {
+        "text": "DB Regio AG Mitte",
+        "key": "OP"
+       }
+      ],
+      "abgangsOrt": {
+       "name": "Frankfurt(Main)Hbf",
+       "locationId": "A=1@O=Frankfurt(Main)Hbf@X=8662833@Y=50106682@U=80@L=8000105@i=U×008011068@",
+       "evaNr": "8000105",
+       "position": {
+        "latitude": 50.106815,
+        "longitude": 8.663003
+       },
+       "stationId": "1866"
+      },
+      "abgangsDatum": "2026-11-28T22:34:00+01:00",
+      "ezAbgangsDatum": "2026-11-28T22:36:00+01:00",
+      "ankunftsOrt": {
+       "name": "Ladenburg",
+       "locationId": "A=1@O=Ladenburg@X=8602803@Y=49474246@U=80@L=8003489@i=U×008011332@",
+       "evaNr": "8003489",
+       "position": {
+        "latitude": 49.47349,
+        "longitude": 8.602128
+       },
+       "stationId": "3490"
+      },
+      "ankunftsDatum": "2026-11-28T23:26:00+01:00",
+      "ezAnkunftsDatum": "2026-11-28T23:28:00+01:00",
+      "verkehrsmittelNummer": "4685",
+      "zugNummer": "4685",
+      "richtung": "Neu-Edingen/Friedrichsfeld",
+      "produktGattung": "RB",
+      "produktGattungen": "RB",
+      "wagenreihung": true,
+      "auslastungsInfos": [
+       {
+        "klasse": "KLASSE_2",
+        "stufe": 2,
+        "anzeigeTextKurz": "Mittlere Auslastung erwartet",
+        "anzeigeTextLang": "Wir erwarten im Verlauf Ihrer Reise eine mittlere Auslastung."
+       }
+      ],
+      "parallelZuege": [],
+      "weiterfahrtAmGleichenBahnsteig": false,
+      "weitereAbfahrten": true,
+      "weitereFahrtoptionen": "VORLAUF"
+     },
+     {
+      "reservierungsMeldungen": [],
+      "nummer": 1,
+      "abschnittsDauer": 300,
+      "typ": "FUSSWEG",
+      "halte": [],
+      "distanz": 57,
+      "himNotizen": [],
+      "echtzeitNotizen": [],
+      "attributNotizen": [],
+      "abgangsOrt": {
+       "name": "Ladenburg",
+       "locationId": "A=1@O=Ladenburg@X=8602803@Y=49474246@U=80@L=8003489@i=U×008011332@",
+       "evaNr": "8003489",
+       "position": {
+        "latitude": 49.47349,
+        "longitude": 8.602128
+       },
+       "stationId": "3490"
+      },
+      "abgangsDatum": "2026-11-28T23:26:00+01:00",
+      "ezAbgangsDatum": "2026-11-28T23:28:00+01:00",
+      "ankunftsOrt": {
+       "name": "Bahnhof, Ladenburg",
+       "locationId": "A=1@O=Bahnhof, Ladenburg@X=8602812@Y=49473743@U=80@L=365348@i=U×008098363@",
+       "evaNr": "365348",
+       "mainMastEvaNr": "8003489",
+       "position": {
+        "latitude": 49.473743,
+        "longitude": 8.602812
+       },
+       "stationId": "3490"
+      },
+      "ankunftsDatum": "2026-11-28T23:31:00+01:00",
+      "ezAnkunftsDatum": "2026-11-28T23:33:00+01:00",
+      "produktGattung": "SONSTIGE",
+      "produktGattungen": "SONSTIGE",
+      "wagenreihung": false,
+      "auslastungsInfos": [
+       {
+        "klasse": "KLASSE_1",
+        "stufe": 0,
+        "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+       },
+       {
+        "klasse": "KLASSE_2",
+        "stufe": 0,
+        "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+       }
+      ],
+      "parallelZuege": [],
+      "weiterfahrtAmGleichenBahnsteig": false,
+      "weitereAbfahrten": false,
+      "anschlussNotiz": {
+       "key": "1"
+      },
+      "verfuegbareZeit": 540
+     },
+     {
+      "administrationId": "8005SV",
+      "risZuglaufId": "Bus_60127",
+      "risAbfahrtId": "365348_2026-11-28T23:37:00+01:00",
+      "kurztext": "Bus",
+      "mitteltext": "Bus RE60E",
+      "langtext": "Bus RE60E",
+      "zuglaufId": "2|#VN#1#ST#1795628797#PI#0#ZI#130024#TA#1#DA#281126#1S#365348#1T#2337#LS#376001#LT#10001#PU#80#RT#1#CA#Bsv#ZE#RE60E#ZB#Bus         RE60E#PC#3#FR#365348#FT#2337#TO#376001#TT#10001#",
+      "reservierungsMeldungen": [],
+      "nummer": 2,
+      "abschnittsDauer": 1440,
+      "typ": "FAHRZEUG",
+      "halte": [
+       {
+        "abgangsDatum": "2026-11-28T23:37:00+01:00",
+        "ezAbgangsDatum": "2026-11-28T23:37:00+01:00",
+        "ort": {
+         "name": "Bahnhof, Ladenburg",
+         "locationId": "A=1@O=Bahnhof, Ladenburg@X=8602812@Y=49473743@U=80@L=365348@i=U×008098363@",
+         "evaNr": "365348",
+         "mainMastEvaNr": "8003489",
+         "position": {
+          "latitude": 49.473743,
+          "longitude": 8.602812
+         },
+         "stationId": "3490"
+        },
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       },
+       {
+        "ankunftsDatum": "2026-11-29T00:01:00+01:00",
+        "ezAnkunftsDatum": "2026-11-29T00:01:00+01:00",
+        "ort": {
+         "name": "Hauptbahnhof, Mannheim",
+         "locationId": "A=1@O=Hauptbahnhof, Mannheim@X=8470526@Y=49479648@U=80@L=376001@i=U×008099086@",
+         "evaNr": "376001",
+         "mainMastEvaNr": "8000244",
+         "position": {
+          "latitude": 49.47965,
+          "longitude": 8.470526
+         },
+         "stationId": "3925"
+        },
+        "gleis": "E",
+        "plattform": "E",
+        "plattformTyp": "ST",
+        "attributNotizen": [],
+        "echtzeitNotizen": [],
+        "himNotizen": [],
+        "auslastungsInfos": [
+         {
+          "klasse": "KLASSE_1",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         },
+         {
+          "klasse": "KLASSE_2",
+          "stufe": 0,
+          "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+         }
+        ],
+        "istZusatzhalt": false
+       }
+      ],
+      "himNotizen": [],
+      "echtzeitNotizen": [],
+      "attributNotizen": [
+       {
+        "text": "Ersatzverkehr",
+        "key": "SV",
+        "priority": 17
+       },
+       {
+        "text": "keine Fahrradbeförderung möglich",
+        "key": "NF",
+        "priority": 260
+       },
+       {
+        "text": "Barrierefreies Fahrzeug",
+        "key": "RG",
+        "priority": 560
+       },
+       {
+        "text": "DB Regio AG Mitte",
+        "key": "OP"
+       }
+      ],
+      "abgangsOrt": {
+       "name": "Bahnhof, Ladenburg",
+       "locationId": "A=1@O=Bahnhof, Ladenburg@X=8602812@Y=49473743@U=80@L=365348@i=U×008098363@",
+       "evaNr": "365348",
+       "mainMastEvaNr": "8003489",
+       "position": {
+        "latitude": 49.473743,
+        "longitude": 8.602812
+       },
+       "stationId": "3490"
+      },
+      "abgangsDatum": "2026-11-28T23:37:00+01:00",
+      "ezAbgangsDatum": "2026-11-28T23:37:00+01:00",
+      "ankunftsOrt": {
+       "name": "Hauptbahnhof, Mannheim",
+       "locationId": "A=1@O=Hauptbahnhof, Mannheim@X=8470526@Y=49479648@U=80@L=376001@i=U×008099086@",
+       "evaNr": "376001",
+       "mainMastEvaNr": "8000244",
+       "position": {
+        "latitude": 49.47965,
+        "longitude": 8.470526
+       },
+       "stationId": "3925"
+      },
+      "ankunftsDatum": "2026-11-29T00:01:00+01:00",
+      "ezAnkunftsDatum": "2026-11-29T00:01:00+01:00",
+      "verkehrsmittelNummer": "RE60E",
+      "zugNummer": "60127",
+      "richtung": "Hauptbahnhof, Mannheim",
+      "produktGattung": "SONSTIGE",
+      "produktGattungen": "ERSATZVERKEHR",
+      "wagenreihung": false,
+      "auslastungsInfos": [
+       {
+        "klasse": "KLASSE_1",
+        "stufe": 0,
+        "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+       },
+       {
+        "klasse": "KLASSE_2",
+        "stufe": 0,
+        "anzeigeTextKurz": "Keine Auslastungsinformation verfügbar"
+       }
+      ],
+      "parallelZuege": [],
+      "weiterfahrtAmGleichenBahnsteig": false,
+      "weitereAbfahrten": false
+     }
+    ],
+    "zusaetzlicherZubringer": false
+   },
+   "angebote": {
+    "angebotsMeldungen": [
+     "Verbindung liegt in der Vergangenheit"
+    ],
+    "angebotsHinweise": [],
+    "angebotsHinweisDetails": [],
+    "angebotsInformationen": [],
+    "reservierungsMeldungen": [],
+    "alterseingabeErforderlich": false,
+    "angebotseinholungNachgelagert": false,
+    "angebotsCluster": [],
+    "fahrradmitnahmeMoeglich": "KEINE_ANZEIGE",
+    "rollstuhlmitnahmeMoeglich": "KEINE_ANZEIGE"
+   }
+  }
+ ],
+ "frueherContext": "3|OB|MTµ14µ506777µ506777µ506822µ506822µ0µ0µ325µ506757µ1µ0µ1050µ0µ0µ-2147483648µ1µ2|PDHµ81c0f115ff04f61a7863de1a75c60c37|RDµ28112026|RTµ220000|USµ0|RSµINIT",
+ "spaeterContext": "3|OF|MTµ14µ506928µ506928µ506991µ506991µ0µ0µ325µ506860µ5µ0µ26µ0µ0µ-2147483648µ1µ2|PDHµ81c0f115ff04f61a7863de1a75c60c37|RDµ28112026|RTµ220000|USµ0|RSµINIT"
+}
